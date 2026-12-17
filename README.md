@@ -2,7 +2,7 @@
 
 A cosy retro-pixel 3D printer for your Mac's screen saver. It prints 16 models layer by layer, with real walls, infill and supports, while the real weather, daylight and seasons pass by outside the window.
 
-![Pixel Printer in action](images/demo.gif)
+![The Cube printer finishing a Dala horse](images/cube.gif)
 
 ## Download
 
@@ -14,6 +14,17 @@ Requires macOS 13 or later. Built for Intel and Apple silicon.
 2. Choose **Pixel Printer** in System Settings > Screen Saver.
 
 macOS may show a security warning the first time, because the app is not notarized by Apple yet. If so, open System Settings > Privacy & Security and click **Open Anyway**.
+
+## Pick your printer
+
+Choose one under Options in System Settings > Screen Saver. Both are free.
+
+- **Classic** – an open printer where the bed slides back and forth.
+- **Cube + Color Unit** – an enclosed printer with a glass door, a bed that lowers layer by layer and four spools in the model's own colors.
+
+![Cube + Color Unit](images/cube.png)
+
+![Classic](images/demo.gif)
 
 ## Pro: print your own models
 
