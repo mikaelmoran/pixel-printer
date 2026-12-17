@@ -28,17 +28,24 @@ Choose one under Options in System Settings > Screen Saver. Both are free.
 
 ## Pro: print your own models
 
-Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. The key is personal and permanent, works on all your own Macs and needs no account.
+Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. The key is personal and permanent, made for your Mac, and needs no account.
 
 The Cube also prints your 3MF files in color. Colors from the file, including models painted in Bambu Studio, OrcaSlicer, Creality Print or PrusaSlicer, are loaded into the color unit, up to four per model.
 
-**[Get a Pro key](https://buymeacoffee.com/mikaelmoran/e/611545)** – sent by email after purchase. Paste it under Options.
+**[Get a Pro key](https://buymeacoffee.com/mikaelmoran/e/611545)** – sent by email after purchase.
+
+1. Install the free version and open Options in System Settings > Screen Saver.
+2. Click **Copy** next to **Mac ID** and send it to me when you buy.
+3. Paste the key you get by email under Options.
+
+Getting a new Mac? Email me the new Mac ID and I will send you a new key for free.
 
 ![The whole room](images/room.png)
 
 ## Privacy
 
 - Your 3D files stay on your Mac.
+- The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. The app never sends it anywhere; you choose to share it when you buy a key.
 - To show the weather, the app asks MET Norway's service for a forecast. MET logs the city's rough location and your IP address. You can turn the weather off under Options.
 - The default city comes from your Mac's time zone, and city search happens on your Mac.
 
