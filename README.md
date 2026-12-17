@@ -1,0 +1,34 @@
+# Pixel Printer
+
+A cosy retro-pixel 3D printer for your Mac's screen saver. It prints 16 models layer by layer, with real walls, infill and supports, while the real weather, daylight and seasons pass by outside the window.
+
+![Pixel Printer in action](images/demo.gif)
+
+## Download
+
+**[Download the latest version](https://github.com/mikaelmoran/pixel-printer/releases/latest)** – free, with all 16 built-in models.
+
+Requires macOS 13 or later. Built for Intel and Apple silicon.
+
+1. Unzip the file and double-click **Pixel Printer.saver**.
+2. Choose **Pixel Printer** in System Settings > Screen Saver.
+
+macOS may show a security warning the first time, because the app is not notarized by Apple yet. If so, open System Settings > Privacy & Security and click **Open Anyway**.
+
+## Pro: print your own models
+
+Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. The key is personal and permanent, works on all your own Macs and needs no account.
+
+**[Get a Pro key](https://buymeacoffee.com/mikaelmoran/e/611545)** – sent by email after purchase. Paste it under Options.
+
+![The whole room](images/room.png)
+
+## Privacy
+
+- Your 3D files stay on your Mac.
+- To show the weather, the app asks MET Norway's service for a forecast. MET logs the city's rough location and your IP address. You can turn the weather off under Options.
+- The default city comes from your Mac's time zone, and city search happens on your Mac.
+
+## Credits
+
+Weather adapted from [MET Norway](https://www.met.no/en) and cities from [GeoNames](https://www.geonames.org), both under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
