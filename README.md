@@ -19,8 +19,8 @@ macOS may show a security warning the first time, because the app is not notariz
 
 Choose one under Options in System Settings > Screen Saver. Both are free.
 
-- **Classic** – an open printer where the bed slides back and forth.
-- **Cube + Color Unit** – an enclosed printer with a glass door, a bed that lowers layer by layer and four spools in the model's own colors.
+- **Classic** – an open printer where the bed slides back and forth. It has one spool and prints each model in a single color.
+- **Cube + Color Unit** – an enclosed printer with a glass door, a bed that lowers layer by layer and four spools for multicolor prints.
 
 ![Cube + Color Unit](images/cube.png)
 
@@ -29,6 +29,8 @@ Choose one under Options in System Settings > Screen Saver. Both are free.
 ## Pro: print your own models
 
 Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. The key is personal and permanent, works on all your own Macs and needs no account.
+
+The Cube also prints your 3MF files in color. Colors from the file, including models painted in Bambu Studio, OrcaSlicer, Creality Print or PrusaSlicer, are loaded into the color unit, up to four per model.
 
 **[Get a Pro key](https://buymeacoffee.com/mikaelmoran/e/611545)** – sent by email after purchase. Paste it under Options.
 
