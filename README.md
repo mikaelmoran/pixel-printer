@@ -20,7 +20,7 @@ macOS may show a security warning the first time, because the app is not notariz
 Choose one under Options in System Settings > Screen Saver. Both are free.
 
 - **Classic** – an open printer where the bed slides back and forth. It has one spool and prints each model in a single color.
-- **Cube + Color Unit** – an enclosed printer with a glass door, a bed that lowers layer by layer and four spools for multicolor prints.
+- **Cube + Color Unit** – an enclosed printer with a smoked glass door, a touchscreen, a bed that lowers layer by layer and four spools under a clear lid for multicolor prints.
 
 ![Cube + Color Unit](images/cube.png)
 
