@@ -28,7 +28,7 @@ Choose one under Options in System Settings > Screen Saver. Both are free.
 
 ## Pro: print your own models
 
-Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. The key is personal and permanent, made for your Mac, and needs no account.
+Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. Choose per file whether it gets tree supports, and set the infill density under Options. The key is personal and permanent, made for your Mac, and needs no account.
 
 The Cube also prints your 3MF files in color. Colors from the file, including models painted in Bambu Studio, OrcaSlicer, Creality Print or PrusaSlicer, are loaded into the color unit, up to four per model.
 
