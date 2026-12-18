@@ -28,24 +28,23 @@ Choose one under Options in System Settings > Screen Saver. Both are free.
 
 ## Pro: print your own models
 
-Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. Choose per file whether it gets tree supports, and set the infill density under Options. The key is personal and permanent, made for your Mac, and needs no account.
+Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. Choose per file whether it gets tree supports, and set the infill density under Options. The key is permanent, works on two Macs and needs no account.
 
 The Cube also prints your 3MF files in color. Colors from the file, including models painted in Bambu Studio, OrcaSlicer, Creality Print or PrusaSlicer, are loaded into the color unit, up to four per model.
 
-**[Get a Pro key](https://buymeacoffee.com/mikaelmoran/e/611545)** – sent by email after purchase.
+**[Buy Pro – 45 kr](https://apps.jamimo.se/pixel-printer/)** – your key is sent by email right after purchase.
 
-1. Install the free version and open Options in System Settings > Screen Saver.
-2. Click **Copy** next to **Mac ID** and send it to me when you buy.
-3. Paste the key you get by email under Options.
+1. Install the free version (1.9 or later) and open Options in System Settings > Screen Saver.
+2. Paste your key (it starts with `PIXEL-`). The Mac is activated right away.
 
-Getting a new Mac? Email me the new Mac ID and I will send you a new key for free.
+Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac. Keys bought before 1.9 keep working as before.
 
 ![The whole room](images/room.png)
 
 ## Privacy
 
 - Your 3D files stay on your Mac.
-- The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. The app never sends it anywhere; you choose to share it when you buy a key.
+- The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. With a Pro key, the app sends it to Polar when you activate and about once a day after that, together with your key, your Mac's name and the app version, so the key works on at most two Macs. Without Pro, nothing about your Mac is sent.
 - To show the weather, the app asks MET Norway's service for a forecast. MET logs the city's rough location and your IP address. You can turn the weather off under Options.
 - The default city comes from your Mac's time zone, and city search happens on your Mac.
 
