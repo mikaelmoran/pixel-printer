@@ -45,6 +45,7 @@ Getting a new Mac? Click **Deactivate…** under Options on the old one, or deac
 
 - Your 3D files stay on your Mac.
 - The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. With a Pro key, the app sends it to Polar when you activate and about once a day after that, together with your key, your Mac's name and the app version, so the key works on at most two Macs. Without Pro, nothing about your Mac is sent.
+- Once a day, the app asks GitHub whether a newer version is out. GitHub logs your IP address. You can turn this off under Options.
 - To show the weather, the app asks MET Norway's service for a forecast. MET logs the city's rough location and your IP address. You can turn the weather off under Options.
 - The default city comes from your Mac's time zone, and city search happens on your Mac.
 
