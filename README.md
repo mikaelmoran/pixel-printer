@@ -39,6 +39,8 @@ The Cube also prints your 3MF files in color. Colors from the file, including mo
 
 Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac. Keys bought before 1.9 keep working as before.
 
+Pro needs an internet connection at least once every 30 days.
+
 ![The whole room](images/room.png)
 
 ## Privacy
