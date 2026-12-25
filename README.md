@@ -32,7 +32,7 @@ Pro lets you add your own STL, OBJ and 3MF files and watch them being printed. C
 
 The Cube also prints your 3MF files in color. Colors from the file, including models painted in Bambu Studio, OrcaSlicer, Creality Print or PrusaSlicer, are loaded into the color unit, up to four per model.
 
-**[Buy Pro – 45 kr](https://apps.jamimo.se/pixel-printer/)** – your key is sent by email right after purchase.
+**[Buy Pro – $4.49 / €4.49 / 45 kr](https://apps.jamimo.se/pixel-printer/)** – your key is sent by email right after purchase.
 
 1. Install the free version (1.9 or later) and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `PIXEL-`). The Mac is activated right away.
